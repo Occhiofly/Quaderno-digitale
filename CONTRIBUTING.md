@@ -4,7 +4,7 @@ Grazie per voler dare una mano! Il quaderno è usato da studenti per fare i comp
 
 ## Segnalare un problema o proporre un'idea
 
-Apri una [issue](https://github.com/Occhiofly/quaderno-digitale/issues/new/choose) e scegli il modulo giusto. Racconta in quale materia o in quale momento ti è successo: aiuta tantissimo.
+Apri una [issue](https://github.com/Occhiofly/Quaderno-digitale/issues/new/choose) e scegli il modulo giusto. Racconta in quale materia o in quale momento ti è successo: aiuta tantissimo.
 
 Non allegare quaderni con dati personali tuoi o di compagni.
 

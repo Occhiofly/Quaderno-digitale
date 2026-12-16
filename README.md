@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Occhiofly/quaderno-digitale/actions/workflows/ci.yml"><img src="https://github.com/Occhiofly/quaderno-digitale/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Occhiofly/Quaderno-digitale/actions/workflows/ci.yml"><img src="https://github.com/Occhiofly/Quaderno-digitale/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@ Il Quaderno Digitale è nato così, da uno studente per i suoi compiti. È pensa
 
 ## Installazione
 
-Scarica l'ultima versione dalla pagina [Releases](https://github.com/Occhiofly/quaderno-digitale/releases):
+Scarica l'ultima versione dalla pagina [Releases](https://github.com/Occhiofly/Quaderno-digitale/releases):
 
 - **Installa Quaderno Digitale.exe**: lo installi sul PC, con l'icona sul desktop.
 - **Quaderno Digitale - Portatile.exe**: lo copi su una chiavetta USB e funziona anche sui PC della scuola, senza installare niente.
@@ -99,6 +99,8 @@ Il Quaderno Digitale è stato ideato e progettato da **Alessio Marsili**, che ne
 
 ## Licenza
 
+Il Quaderno Digitale è software libero, distribuito con licenza [GNU GPL 3.0](LICENSE): puoi usarlo, studiarlo, modificarlo e ridistribuirlo, a patto che anche le versioni modificate restino libere con la stessa licenza.
+
 Le librerie usate e le loro licenze sono elencate in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ---
@@ -107,6 +109,6 @@ Le librerie usate e le loro licenze sono elencate in [THIRD_PARTY.md](THIRD_PART
 
 **Quaderno Digitale** ("Digital Notebook") is a desktop app for high-school students who take notes and do homework with the keyboard instead of a pen, including students with dysgraphia or other learning differences.
 
-It combines, in one offline app: notebooks per subject, a math formula editor with step-by-step derivations, concept maps, runnable JavaScript and Python, an Arduino IDE that uploads to real boards, an Arduino Uno + breadboard simulator, and a circuit schematic editor. Everything is saved locally; there are no accounts and no tracking.
+It combines, in one offline app: notebooks per subject, a math formula editor with step-by-step derivations, concept maps, runnable JavaScript and Python, an Arduino IDE that uploads to real boards, an Arduino Uno + breadboard simulator, and a circuit schematic editor. Everything is saved locally; there are no accounts and no tracking. Licensed under the [GNU GPL 3.0](LICENSE).
 
 The interface is currently in Italian and the app runs on Windows. Contributions, especially translations and macOS/Linux builds, are welcome.

@@ -2,7 +2,7 @@
 
 ## Versioni supportate
 
-Riceve correzioni di sicurezza solo l'ultima versione pubblicata nelle [Releases](https://github.com/Occhiofly/quaderno-digitale/releases).
+Riceve correzioni di sicurezza solo l'ultima versione pubblicata nelle [Releases](https://github.com/Occhiofly/Quaderno-digitale/releases).
 
 ## Come segnalare una vulnerabilità
 
