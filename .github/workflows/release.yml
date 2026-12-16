@@ -23,7 +23,7 @@ jobs:
       - name: Crea installer e versione portatile
         run: npx vite build && npx electron-builder --win nsis portable --publish never
       - name: Pubblica la release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           draft: true
           generate_release_notes: true
