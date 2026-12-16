@@ -1,0 +1,39 @@
+name: Qualcosa non funziona
+description: Segnala un errore del Quaderno Digitale
+labels: [bug]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: Cosa è successo?
+      description: Descrivi il problema e cosa ti aspettavi.
+    validations:
+      required: true
+  - type: textarea
+    id: passi
+    attributes:
+      label: Come si ripete
+      description: I passaggi per far succedere di nuovo il problema.
+      placeholder: |
+        1. Apro un quaderno di matematica
+        2. Premo Ctrl + M
+        3. ...
+  - type: input
+    id: versione
+    attributes:
+      label: Versione
+      description: La trovi in basso a sinistra, sotto "Info".
+      placeholder: '1.5.0'
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Quale versione usi?
+      options:
+        - Installata sul PC
+        - Portatile (chiavetta USB)
+        - Sviluppo (npm run dev)
+  - type: textarea
+    id: extra
+    attributes:
+      label: Schermate o altro
+      description: Puoi incollare un'immagine. Non allegare quaderni con dati personali.

@@ -1,3 +1,13 @@
 node_modules/
 dist/
 release/
+
+# Copiati da node_modules con `npm install` (scripts/copy-assets.mjs)
+public/pyodide/
+public/mathlive-fonts/
+
+# Eseguibili: si pubblicano nelle Release di GitHub, non nel codice
+*.exe
+
+# Impostazioni locali
+.claude/settings.local.json
