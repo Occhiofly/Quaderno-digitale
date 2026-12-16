@@ -70,7 +70,7 @@ Si salvano da soli in `%APPDATA%\Quaderno Digitale\quaderni.json`, e ogni 5 minu
 
 - `npm run dev`: avvia l'app in modalità sviluppo
 - `npm run installer`: crea l'installer e la versione portatile in `%LOCALAPPDATA%\quaderno-build` (non usare una cartella sul Desktop: Windows blocca un passaggio della compilazione)
-- `npx vite build && npx electron scripts/screenshots.cjs Presentazione/immagini`: rifà le foto delle schermate per la presentazione
+- `npx vite build && npx electron scripts/screenshots.cjs docs/immagini`: rifà le foto delle schermate per la presentazione
 - `npx vite build && npx electron scripts/smoke-test.cjs`: prova veloce che JavaScript e Python girino nell'app vera
 - Python (Pyodide) è copiato da `node_modules/pyodide` in `public/pyodide/` (`pyodide.mjs`, `pyodide.asm.mjs`, `pyodide.asm.wasm`, `pyodide-lock.json`, `python_stdlib.zip`): ricopiarli se si aggiorna Pyodide.
 - L'app per PC viene servita dall'indirizzo interno `app://quaderno/` (`electron/protocol.cjs`) e non più da `file://`, perché Python (WebAssembly) ne ha bisogno.

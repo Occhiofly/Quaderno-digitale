@@ -1,0 +1,25 @@
+name: Un'idea per il quaderno
+description: Proponi una nuova funzione o un miglioramento
+labels: [idea]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Quale problema risolve?
+      description: Racconta quando ti servirebbe, ad esempio durante una lezione o un compito.
+    validations:
+      required: true
+  - type: textarea
+    id: soluzione
+    attributes:
+      label: Come te la immagini?
+  - type: dropdown
+    id: chi
+    attributes:
+      label: Chi sei?
+      options:
+        - Studente
+        - Insegnante
+        - Genitore
+        - Sviluppatore
+        - Altro

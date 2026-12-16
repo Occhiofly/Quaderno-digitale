@@ -1,0 +1,31 @@
+name: Release
+
+# Si avvia quando si pubblica un tag di versione, ad esempio v1.5.0.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    name: Installer per Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Crea installer e versione portatile
+        run: npx vite build && npx electron-builder --win nsis portable --publish never
+      - name: Pubblica la release
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          generate_release_notes: true
+          files: |
+            release/*.exe
