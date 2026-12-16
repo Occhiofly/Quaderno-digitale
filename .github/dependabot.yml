@@ -5,8 +5,14 @@ updates:
     schedule:
       interval: monthly
     groups:
-      dipendenze:
-        patterns: ['*']
+      # Aggiornamenti minori e correzioni in un'unica PR: non dovrebbero rompere nulla.
+      dipendenze-minori:
+        update-types: [minor, patch]
+    ignore:
+      # I salti di versione principale (es. React 18 → 19, Vite 6 → 8) cambiano le API:
+      # si fanno a mano, una libreria alla volta, provando l'app.
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
