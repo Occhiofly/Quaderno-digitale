@@ -122,14 +122,9 @@ export function AboutModal({ onClose }) {
         </div>
       </div>
       <p>
-        Un quaderno per studiare e fare i compiti con la tastiera invece che con la penna: quaderni per materia, formule
-        matematiche, espressioni svolte passo per passo, mappe concettuali, riassunti e approfondimenti.
-      </p>
-      <p className="about-credits">
-        Ideato e progettato da <strong>{__APP_AUTHOR__}</strong>
-        <br />
-        Programmato con l’assistenza dell’intelligenza artificiale Claude (Anthropic)
-        <br />© 2026 {__APP_AUTHOR__}
+        Un quaderno per studiare e fare i compiti con la tastiera invece che con la penna. Dentro ci sono i quaderni per
+        materia, le formule di matematica e le espressioni svolte passo per passo, le mappe concettuali, la programmazione
+        in JavaScript e Python, Arduino con il simulatore dei circuiti e gli schemi elettrici.
       </p>
       {info && <p className="about-data">I quaderni sono salvati in: {info.dataDir}</p>}
       <div className="modal-actions">

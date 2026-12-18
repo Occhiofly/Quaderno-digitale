@@ -17,6 +17,7 @@
   <a href="#perché-esiste">Perché esiste</a> ·
   <a href="#cosa-sa-fare">Cosa sa fare</a> ·
   <a href="#installazione">Installazione</a> ·
+  <a href="#-video-come-installarlo-e-iniziare-un-quaderno">🎬 Video</a> ·
   <a href="#guida-alluso">Guida all'uso</a> ·
   <a href="#per-chi-sviluppa">Per chi sviluppa</a> ·
   <a href="#english">English</a>
@@ -57,10 +58,18 @@ Il Quaderno Digitale è nato così, da uno studente per i suoi compiti. È pensa
 
 ## Installazione
 
-Scarica l'ultima versione dalla pagina [Releases](https://github.com/Occhiofly/Quaderno-digitale/releases):
+### 🎬 Video: come installarlo e iniziare un quaderno
 
-- **Installa Quaderno Digitale.exe**: lo installi sul PC, con l'icona sul desktop.
-- **Quaderno Digitale - Portatile.exe**: lo copi su una chiavetta USB e funziona anche sui PC della scuola, senza installare niente.
+In un minuto e mezzo: dove scaricarlo, come installarlo e come creare il primo quaderno con una pagina e una formula.
+
+https://github.com/user-attachments/assets/8491b921-be16-4167-b738-df1460cc8fdf
+
+### Download
+
+Scarica l'ultima versione dalla pagina [Releases](https://github.com/Occhiofly/Quaderno-digitale/releases/latest), nella sezione **Assets**:
+
+- **Quaderno.Digitale.Setup.….exe**: lo installi sul PC, con l'icona sul desktop. Durante l'installazione scegli **Only for me**.
+- **Quaderno.Digitale.….-.Portatile.exe**: lo copi su una chiavetta USB e funziona anche sui PC della scuola, senza installare niente.
 
 Per ora è disponibile solo per Windows. L'eseguibile non è ancora firmato: se Windows mostra "Windows ha protetto il PC", clicca **Ulteriori informazioni → Esegui comunque**.
 
