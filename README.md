@@ -158,7 +158,7 @@ Le idee e le segnalazioni sono benvenute: leggi [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Come è stato costruito
 
-Il Quaderno Digitale è stato ideato e progettato da **Alessio Marsili**, che ne ha deciso le funzioni e lo ha provato ogni giorno per studiare. Il codice è stato scritto con l'assistenza dell'intelligenza artificiale Claude (Anthropic). Alcune idee sono arrivate dai professori di Alessio.
+Il Quaderno Digitale è stato ideato e progettato da **Occhiofly**, che ne ha deciso le funzioni e lo ha provato ogni giorno per studiare. Il codice è stato scritto con l'assistenza dell'intelligenza artificiale Claude (Anthropic). Alcune idee sono arrivate dai professori di Alessio.
 
 ## Licenza
 
