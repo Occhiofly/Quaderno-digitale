@@ -10,6 +10,18 @@ Le modifiche importanti di ogni versione. Il formato segue [Keep a Changelog](ht
 - GitHub Actions: test e build a ogni modifica, installer per Windows a ogni versione.
 - Python e i font delle formule vengono copiati da `node_modules` durante `npm install`, invece di stare nel repository.
 
+## [1.6.0] - 2026-12-18
+
+### Aggiunto
+- Cartelle dentro i quaderni: "+ Cartella" crea una cartella con un nome (es. "Esercizio 1") dove mettere più fogli insieme (pagine, mappe, sketch Arduino, schemi).
+- Il pulsante ➕ sulla cartella aggiunge un foglio direttamente dentro la cartella.
+- Le pagine si spostano in una cartella col pulsante 📁 ("Sposta in…") oppure trascinandole sulla cartella; trascinandole sul nome del quaderno escono dalle cartelle.
+- Le cartelle si aprono e si chiudono, si rinominano e mostrano quante pagine contengono. In cima alla pagina si vede in che cartella si trova.
+
+### Cambiato
+- Le frecce ↑ ↓ spostano la pagina solo tra le pagine della stessa cartella.
+- Eliminando una cartella le sue pagine non vengono cancellate: restano nel quaderno, fuori dalle cartelle.
+
 ## [1.5.1] - 2026-12-18
 
 ### Aggiunto

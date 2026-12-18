@@ -8,7 +8,7 @@ const SchemaEditor = lazy(() => import('../schema/SchemaEditor.jsx'));
 
 const dateFormat = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 
-export default function PageView({ notebook, page, onChange }) {
+export default function PageView({ notebook, folder, page, onChange }) {
   // Mappe e schemi sanno fare una "foto" di sé stessi per il PDF.
   const mapRef = useRef(null);
   const imageLoaded = useRef(null);
@@ -45,6 +45,7 @@ export default function PageView({ notebook, page, onChange }) {
         <div className="page-heading">
           <span className="crumb">
             {notebook.icon} {notebook.name}
+            {folder && <> › 📁 {folder.name}</>}
           </span>
           <input
             className="page-title"

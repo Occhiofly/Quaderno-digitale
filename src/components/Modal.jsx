@@ -136,6 +136,36 @@ export function AboutModal({ onClose }) {
   );
 }
 
+export function FolderModal({ folder, onSave, onClose }) {
+  const [name, setName] = useState(folder?.name ?? '');
+
+  const submit = (e) => {
+    e.preventDefault();
+    if (!name.trim()) return;
+    onSave(name.trim());
+    onClose();
+  };
+
+  return (
+    <Modal title={folder ? 'Rinomina cartella' : 'Nuova cartella'} onClose={onClose}>
+      <form onSubmit={submit} className="form">
+        <label>
+          Nome della cartella
+          <input autoFocus value={name} onChange={(e) => setName(e.target.value)} placeholder="Es. Esercizio 1, Verifica, Compiti…" />
+        </label>
+        <div className="modal-actions">
+          <button type="button" className="btn" onClick={onClose}>
+            Annulla
+          </button>
+          <button type="submit" className="btn primary" disabled={!name.trim()}>
+            {folder ? 'Salva' : 'Crea cartella'}
+          </button>
+        </div>
+      </form>
+    </Modal>
+  );
+}
+
 export function ConfirmModal({ message, onConfirm, onClose }) {
   return (
     <Modal title="Sei sicuro?" onClose={onClose}>
