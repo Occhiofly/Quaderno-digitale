@@ -10,6 +10,14 @@ Le modifiche importanti di ogni versione. Il formato segue [Keep a Changelog](ht
 - GitHub Actions: test e build a ogni modifica, installer per Windows a ogni versione.
 - Python e i font delle formule vengono copiati da `node_modules` durante `npm install`, invece di stare nel repository.
 
+## [1.5.1] - 2026-12-18
+
+### Aggiunto
+- Video "Come installarlo e iniziare un quaderno" nel README (`docs/video`).
+
+### Cambiato
+- La finestra Informazioni ora descrive solo che cos'è il programma e cosa contiene.
+
 ## [1.5.0] - 2026-12-15
 
 Prima versione completa, usata per studiare prima della pubblicazione su GitHub.
