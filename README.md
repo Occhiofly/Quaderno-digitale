@@ -35,7 +35,7 @@ Il Quaderno Digitale è nato così, da uno studente per i suoi compiti. È pensa
 
 | | |
 |---|---|
-| 📚 **Quaderni per materia** | Un quaderno per ogni materia, con il suo colore; pagine a righe o a quadretti. |
+| 📚 **Quaderni per materia** | Un quaderno per ogni materia, con il suo colore; pagine a righe o a quadretti. Dentro un quaderno puoi fare **cartelle** (es. "Esercizio 1") per tenere insieme più fogli. |
 | ➗ **Formule** | `Ctrl + M` e scrivi: `/` fa la frazione, `^` l'esponente, `sqrt` la radice. |
 | 🧮 **Svolgimenti** | Espressioni ed equazioni passo per passo: `Invio` copia la riga sotto e cambi solo quello che hai calcolato. |
 | 🗺️ **Mappe concettuali** | Concetti e frecce colorate; una freccia si può dividere in più rami. |
