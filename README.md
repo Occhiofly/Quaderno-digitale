@@ -60,9 +60,9 @@ Il Quaderno Digitale è nato così, da uno studente per i suoi compiti. È pensa
 
 ### 🎬 Video: come installarlo e iniziare un quaderno
 
-<a href="docs/video/come-installare-e-iniziare.mp4"><img src="docs/video/anteprima.png" width="640" alt="Video: come installare il Quaderno Digitale e creare il primo quaderno"></a>
+In un minuto e mezzo: dove scaricarlo, come installarlo e come creare il primo quaderno con una pagina e una formula.
 
-In un minuto e mezzo: dove scaricarlo, come installarlo e come creare il primo quaderno con una pagina e una formula. Clicca sull'immagine per aprire il video.
+https://github.com/user-attachments/assets/8491b921-be16-4167-b738-df1460cc8fdf
 
 ### Download
 
