@@ -13,7 +13,7 @@ Le modifiche importanti di ogni versione. Il formato segue [Keep a Changelog](ht
 ## [1.5.1] - 2026-12-18
 
 ### Aggiunto
-- Video "Come installarlo e iniziare un quaderno" nel README (`docs/video`).
+- Video "Come installarlo e iniziare un quaderno" nel README, con il player di GitHub.
 
 ### Cambiato
 - La finestra Informazioni ora descrive solo che cos'è il programma e cosa contiene.
